@@ -1,7 +1,7 @@
 {
   "name": "mamba-brand-sponsor-finder",
   "displayName": "Brand Sponsor Finder",
-  "version": "1.1.2",
+  "version": "1.1.4",
   "description": "MCP server for Brand Sponsor Finder. Find brands that pay creators in a niche, from YouTube descriptions, podcast show notes, newsletters, event sponsor pages, partnership jobs, and creator programs, with evidence links. Runs on Apify.",
   "author": {
     "name": "Mamba Labs",
@@ -36,7 +36,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-brand-sponsor-finder@1.1.2"
+        "@mambalabsdev/mcp-brand-sponsor-finder@1.1.4"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"

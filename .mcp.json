@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-brand-sponsor-finder@1.1.2"
+        "@mambalabsdev/mcp-brand-sponsor-finder@1.1.4"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
