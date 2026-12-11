@@ -6,6 +6,8 @@
 
 Find the brands that paid creators in a niche in the last 90 days, with the public evidence for each placement. One row per brand with a recency score and a 90 day spend proxy (`sightings_90d`, `distinct_creators_90d`), and one row per sighting with its evidence link, date, and promo code.
 
+![Brand Sponsor Finder output sample](docs/screenshots/brand-sponsor-finder.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
